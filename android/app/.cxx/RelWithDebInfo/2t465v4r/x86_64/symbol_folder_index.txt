@@ -1,0 +1,1 @@
+/run/media/maximus-fedora/Windows-SSD/AndroidStudio/codecanyon-6ammart-delivery-man-app/Delivery/build/app/intermediates/cxx/RelWithDebInfo/2t465v4r/obj/x86_64

@@ -1,0 +1,154 @@
+{
+  "project_info": {
+    "project_number": "713330943584",
+    "firebase_url": "https://fixmyhome-7a98a-default-rtdb.firebaseio.com",
+    "project_id": "fixmyhome-7a98a",
+    "storage_bucket": "fixmyhome-7a98a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713330943584:android:f545d4602f7f4fd708c505",
+        "android_client_info": {
+          "package_name": "com.fixmyhome.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "713330943584-3k0avg5fcnq874tlduf8jjdsnsce14n4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fixmyhome.customer",
+            "certificate_hash": "9995ef12bd26300a8dd867337918bd49421a03e5"
+          }
+        },
+        {
+          "client_id": "713330943584-loqf0pnnrg7fgqbkjq5iisoogm9ab1fe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fixmyhome.customer",
+            "certificate_hash": "b75daf3dc6fbcd2a74f0f412b7ce684f23de823c"
+          }
+        },
+        {
+          "client_id": "713330943584-s4d59qmi92olhl3gcdmb2dimnbant3rb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fixmyhome.customer",
+            "certificate_hash": "6ec6d14f31b22c3bc2d5a8dbc670d15d8497e260"
+          }
+        },
+        {
+          "client_id": "713330943584-fp99e50drmu7r68teordcfr6ouln3gsj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzsLXhFMYUrx5uMrtpVHUxRkn8elAOT8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713330943584-73rk6ac0e0d7vj0kiu432ci1d1nhhmth.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713330943584:android:82c24c24ea7708d208c505",
+        "android_client_info": {
+          "package_name": "com.fixmyhome.provider"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "713330943584-3k9doj31701b7cmod1l8hgavq5df92j0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fixmyhome.provider",
+            "certificate_hash": "2c611dbc16caec1af6a3d38d64d7bdaa33503627"
+          }
+        },
+        {
+          "client_id": "713330943584-p76u44euqs9j2lacmn2liq2d64mkuqpg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fixmyhome.provider",
+            "certificate_hash": "b75daf3dc6fbcd2a74f0f412b7ce684f23de823c"
+          }
+        },
+        {
+          "client_id": "713330943584-fp99e50drmu7r68teordcfr6ouln3gsj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzsLXhFMYUrx5uMrtpVHUxRkn8elAOT8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713330943584-73rk6ac0e0d7vj0kiu432ci1d1nhhmth.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713330943584:android:9035b99597de506808c505",
+        "android_client_info": {
+          "package_name": "com.fixmyhome.provider"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "713330943584-6iud2lbcjfl7r3udir0dlg5b1cl09chr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fixmyhome.provider",
+            "certificate_hash": "b75daf3dc6fbcd2a74f0f412b7ce684f23de823c"
+          }
+        },
+        {
+          "client_id": "713330943584-snkdfu65rv66fkh4vomd359inrhejkhn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fixmyhome.provider",
+            "certificate_hash": "2c611dbc16caec1af6a3d38d64d7bdaa33503627"
+          }
+        },
+        {
+          "client_id": "713330943584-fp99e50drmu7r68teordcfr6ouln3gsj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzsLXhFMYUrx5uMrtpVHUxRkn8elAOT8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713330943584-73rk6ac0e0d7vj0kiu432ci1d1nhhmth.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,2 @@
+/run/media/maximus-fedora/Windows-SSD/AndroidStudio/codecanyon-6ammart-delivery-man-app/Delivery/android/app/.cxx/RelWithDebInfo/2t465v4r/x86/CMakeFiles/edit_cache.dir
+/run/media/maximus-fedora/Windows-SSD/AndroidStudio/codecanyon-6ammart-delivery-man-app/Delivery/android/app/.cxx/RelWithDebInfo/2t465v4r/x86/CMakeFiles/rebuild_cache.dir

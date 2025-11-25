@@ -1,0 +1,1 @@
+/run/media/maximus-fedora/Windows-SSD/AndroidStudio/codecanyon-6ammart-delivery-man-app/Delivery/build/app/intermediates/cxx/Debug/1f364e4a/obj/arm64-v8a

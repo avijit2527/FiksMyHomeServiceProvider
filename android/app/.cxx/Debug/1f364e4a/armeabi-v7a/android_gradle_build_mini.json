@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/run/media/maximus-fedora/Windows-SSD/Flutter/flutter_linux_3_29_0/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/maximus-fedora/Android/Sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/run/media/maximus-fedora/Windows-SSD/AndroidStudio/codecanyon-6ammart-delivery-man-app/Delivery/android/app/.cxx/Debug/1f364e4a/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/maximus-fedora/Android/Sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/run/media/maximus-fedora/Windows-SSD/AndroidStudio/codecanyon-6ammart-delivery-man-app/Delivery/android/app/.cxx/Debug/1f364e4a/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
